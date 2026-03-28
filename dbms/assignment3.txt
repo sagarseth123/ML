@@ -1,0 +1,35 @@
+2 QUESTIONS
+Consider the following relations:
+Student(snum: integer, sname: string, major: string, level: string, age: integer)
+Class(name: string, meets_at: time, room: string, fid: integer)
+Enrolled(snum: integer, cname: string)
+Faculty (fid: integer, fname: string, deptid: integer)
+The meaning of these relations is straightforward; for example, Enrolled has one record per student-class pair such
+that the student is enrolled in the class.
+Write the following queries in SQL. No duplicates should be printed in any of the answers.
+
+
+
+(1) Find the serial numbers (snum), names (sname) and levels of all students.
+(Ans) select snum, sname, level from student;
+
+(2) Find the serial numbers (snum), names (sname) and ages students having "Computer Engineering" as major.
+(ans) select snum, sname, age from student where major = "Computer Engineering";
+
+(3) Find the serial numbers of all students having age <= 20.
+(Ans) select snum from student where age <= 20;
+
+(4) Find names and levels of all students having "Psychology" or "Computer Science" as major and having age 18.
+(Ans) select sname, level from student where (major = "Psychology" or major = "Computer Science") and age = 18;
+
+(5) Find the names of all faculty members who belong to department 68 or 12.
+(Ans) select fname from faculty where deptid = 68 or deptid = 12;
+
+(6) Find all classes conducted in room "R128".
+(Ans) select * from class where room = "R128";
+
+(7) Find all the faculty members who use room "R15". (List their ids, names and department ids).
+(Ans) select fid, fname, deptid from faculty where fid in (select fid from class where room = "R15");
+
+(8) Find the name of the faculty member who teaches "Orbital Mechanics".
+(ans) Select fname from faculty where fid in (select fid from class where name = "Orbital Mechanics");

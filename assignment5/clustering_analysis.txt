@@ -1,0 +1,17 @@
+Converged at iteration 3
+K=2 Silhouette Score=0.6808
+Converged at iteration 6
+K=3 Silhouette Score=0.5526
+Converged at iteration 5
+K=4 Silhouette Score=0.4154
+Converged at iteration 8
+K=5 Silhouette Score=0.3985
+Converged at iteration 8
+K=6 Silhouette Score=0.4689
+Converged at iteration 8
+K=7 Silhouette Score=0.4790
+Converged at iteration 10
+K=8 Silhouette Score=0.2541
+
+
+in results we can see that we are getting a max value of silhoutte scores as 0.68 at k=2

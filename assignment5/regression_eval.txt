@@ -1,0 +1,11 @@
+Fold 1: train=(344, 29), test=(173, 29)
+  Ridge: best_params={'alpha': 100}, test_mse=1.8986, test_r2=0.0031
+  Lasso: best_params={'alpha': 0.1}, test_mse=1.9113, test_r2=-0.0036
+Fold 2: train=(345, 29), test=(172, 29)
+  Ridge: best_params={'alpha': 100}, test_mse=0.1724, test_r2=-0.1057
+  Lasso: best_params={'alpha': 1}, test_mse=0.1620, test_r2=-0.0392
+Fold 3: train=(345, 29), test=(172, 29)
+  Ridge: best_params={'alpha': 100}, test_mse=0.9170, test_r2=0.0125
+  Lasso: best_params={'alpha': 1}, test_mse=0.9286, test_r2=-0.0000
+Ridge mean_test_mse=0.9960, mean_test_r2=-0.0300
+Lasso mean_test_mse=1.0006, mean_test_r2=-0.0143

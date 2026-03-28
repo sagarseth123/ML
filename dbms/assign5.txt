@@ -1,0 +1,14 @@
+(1) Find the name and number of students who have enrolled in Database Systems but not in Operating System Design.
+query: 
+    SELECT s.sname, s.snum
+    -> FROM student s
+    -> JOIN enrolled e ON s.snum = e.snum
+    -> WHERE e.cname = 'Database Systems'
+    -> AND s.snum NOT IN (
+    ->     SELECT snum
+    ->     FROM enrolled
+    ->     WHERE cname = 'Operating System Design'
+    -> );
+
+    SC: 
+    

@@ -1,0 +1,5 @@
+1) analysis of pearson correlation and slope: as slope kept on decresing, going towards the global minima the pearson correlation also goes near to 1 that shows decresing slope means better better correlation with the features and good results
+2) slope_m_vs_r2_coefficient_of_determination: as slope decreased the model get more and more better than means predicted model
+3) r2_coefficient_of_determination_vs_training_samples: model keeps on predicting better than mean model as we increase the number of r2_coefficient_of_determination_vs_training_samples
+4) loss_vs_trainig_smapels: loss keeps on decreasing as give the training samples more
+ 
